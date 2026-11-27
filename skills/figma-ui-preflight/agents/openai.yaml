@@ -1,0 +1,13 @@
+interface:
+  display_name: UI设计交付自检
+  short_description: 收集需求背景，检查Figma流程、状态和视觉一致性，并定位标注问题
+  default_prompt: 请使用 $figma-ui-preflight 检查这份Figma设计交付，先用交互表单收集必填的需求背景，再检查流程完整性、交互状态和视觉一致性，并在对应位置标注结果。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
