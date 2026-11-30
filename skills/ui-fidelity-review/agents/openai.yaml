@@ -1,0 +1,13 @@
+interface:
+  display_name: UI 还原度走查
+  short_description: 对比设计稿与实现截图，生成可标注、复核并导出给开发的离线 HTML 走查单
+  default_prompt: 使用 $ui-fidelity-review 对比这两张图，生成可编辑的 HTML 走查单。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -26,3 +26,9 @@ cp -R chinamc-UED/skills/figma-ui-preflight "$HOME/.agents/skills/"
 ## 发布维护
 
 团队成员从本仓库的默认分支获取当前版本。维护者更新个人技能后，将相同变更发布到此仓库的 `skills/figma-ui-preflight/`。个人技能编辑器中的保存操作需要另行发布。
+
+## UI 还原度走查
+
+将 [ui-fidelity-review](skills/ui-fidelity-review) 整个目录复制到本机 `~/.agents/skills/`，更新时先拉取仓库再复制。生成 HTML 需要 Python 3 和 Pillow。
+
+调用示例：`$ui-fidelity-review 图 1 是截图，图 2 是设计稿。忽略文案和数据差异，生成可编辑 HTML 走查单。` 复核后勾选「确认给开发」并导出已确认项。
